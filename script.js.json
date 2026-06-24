@@ -1,0 +1,56 @@
+function login() {
+      const u = document.getElementById("user").value;
+        const p = document.getElementById("pass").value;
+
+          if (u && p) {
+              document.getElementById("loginBox").style.display = "none";
+                  document.getElementById("dashboard").classList.remove("hidden");
+                    } else {
+                        alert("Preencha os campos!");
+                          }
+                          }
+
+                          // gráfico simples simulado
+                          let data = [75, 78, 80, 77, 76, 79, 78];
+
+                          let canvas = document.getElementById("grafico");
+                          let ctx = canvas.getContext("2d");
+
+                          function draw() {
+                            if (!ctx) return;
+
+                              ctx.clearRect(0,0,canvas.width,canvas.height);
+                                ctx.beginPath();
+
+                                  for (let i = 0; i < data.length; i++) {
+                                      ctx.lineTo(i * 40, 100 - (data[i] - 60));
+                                        }
+
+                                          ctx.strokeStyle = "green";
+                                            ctx.stroke();
+                                            }
+
+                                            setInterval(() => {
+                                              let newVal = 70 + Math.floor(Math.random() * 15);
+                                                data.push(newVal);
+                                                  data.shift();
+
+                                                    const bpm = document.getElementById("bpm");
+                                                      if (bpm) bpm.innerText = newVal;
+
+                                                        draw();
+                                                        }, 3000);
+
+                                                        function simularEmergencia() {
+                                                          const box = document.getElementById("alertBox");
+
+                                                            box.classList.add("alert");
+                                                              box.innerHTML = `
+                                                                  🚨 ALERTA ENVIADO!<br>
+                                                                      Batimentos fora do padrão detectados!<br>
+                                                                          Notificação enviada para responsável
+                                                                            `;
+
+                                                                              alert("Notificação enviada!");
+                                                                              }
+}

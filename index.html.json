@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+    <title>Safe Live - Monitoramento de Idosos</title>
+      <link rel="stylesheet" href="style.css">
+      </head>
+
+      <body>
+
+      <header>
+        <h1>Safe Live</h1>
+          <p>Painel de Monitoramento do Idoso</p>
+          </header>
+
+          <div class="login" id="loginBox">
+            <h2>🔐 Login do Responsável</h2>
+              <input id="user" placeholder="Usuário">
+                <input id="pass" type="password" placeholder="Senha">
+                  <button onclick="login()">Entrar</button>
+                  </div>
+
+                  <div class="dashboard hidden" id="dashboard">
+
+                    <h2>👵 Dona Helena</h2>
+
+                      <div class="card">
+                          <p>📍 Localização: São Paulo (simulado)</p>
+                            </div>
+
+                              <div class="card">
+                                  <p>💊 Lembrete: Tomar medicamento às 14:00</p>
+                                    </div>
+
+                                      <div class="card">
+                                          <p>❤️ Batimentos: <span id="bpm">78</span> bpm</p>
+                                            </div>
+
+                                              <canvas id="grafico" height="120"></canvas>
+
+                                                <div class="card" id="alertBox">
+                                                    <p>🟢 Nenhum alerta no momento</p>
+                                                      </div>
+
+                                                        <button onclick="simularEmergencia()">🚨 Simular Emergência</button>
+
+                                                        </div>
+
+                                                        <script src="script.js"></script>
+                                                        </body>
+                                                        </html>
